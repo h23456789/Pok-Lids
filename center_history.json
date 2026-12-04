@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-03T07:26:58.951Z",
+  "last_sync": "2026-12-04T07:57:25.920Z",
   "total": 19,
   "history": [
     {
@@ -188,6 +188,23 @@
       ],
       "removed": [],
       "changed": []
+    },
+    {
+      "time": "2026-12-04T07:57:25.920Z",
+      "type": "center",
+      "total": 19,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "id": "pokemon-center-64247022b754",
+          "prefecture": null,
+          "title": "Pokémon Center BANGKOK",
+          "lat": "",
+          "lng": "",
+          "address": "centralwOrld, C604/2 Level 64, 4/1-4/2, 4/4 Ratchadamri Road, Pathum Wan, Pathum Wan, Bangkok10330"
+        }
+      ]
     }
   ]
 }
